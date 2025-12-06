@@ -1,0 +1,83 @@
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# =========================
+# VIRTUAL ENV
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# IDE / EDITORS
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# JUPYTER
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# DATA FILES
+# =========================
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.json
+
+# =========================
+# GENERATED PLOTS
+# =========================
+salary/
+plots/
+*.png
+*.jpg
+
+# =========================
+# TEMP / LOG
+# =========================
+*.log
+*.tmp
+
+# =========================
+# SECRET FILES
+# =========================
+.env
+.env.*
+
+# =========================
+# REPORTS / EXPORTS
+# =========================
+reports/*.pdf
+reports/*.docx
+
+# Данные и результаты
+data/
+output/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
